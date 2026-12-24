@@ -78,7 +78,6 @@ h3 { font-size: 1.45rem; letter-spacing: -0.02em; }
 .button.dark { background: var(--ink); color: #fff; }
 .button.email { text-transform: none; letter-spacing: 0; font-size: 1rem; overflow-wrap: normal; }
 @media (max-width: 520px) { .button.email { font-size: 0.95rem; padding-inline: 16px; } }
-.button.static, .button.static:hover, .button.static:active { box-shadow: none; transform: none; cursor: default; }
 
 /* Card stack: the app's deck, peeking edges included */
 .card {
@@ -97,6 +96,8 @@ h3 { font-size: 1.45rem; letter-spacing: -0.02em; }
 .hero .wrap { display: grid; gap: clamp(36px, 6vw, 72px); align-items: center; grid-template-columns: 1.1fr 0.9fr; }
 .hero h1 { margin-bottom: 20px; }
 .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin-top: 30px; }
+.app-store-badge { display: inline-flex; }
+.app-store-badge svg { display: block; height: 48px; width: auto; }
 .cta-note { color: var(--ink-soft); font-size: 0.95rem; }
 
 

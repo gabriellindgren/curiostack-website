@@ -7,6 +7,8 @@ Static website for CurioStack, an iOS app, at https://curiostack.moonlitcode.com
 - The look follows the app: paper `#F5EDD9`, black 3 px outlines, cards in yellow, coral, sky, lilac and mint,
   rounded black type. Always light, like the app.
 - `images/` holds the app icon at 256, 180 and 32 px; `images/app/` contains the deck and reader screenshots as AVIF with PNG fallbacks.
+- The hero shows the official App Store badge linking to https://apps.apple.com/app/id6840333651, and the
+  `apple-itunes-app` meta tag lets Safari on iPhone offer the app in a Smart App Banner.
 - No cookies, analytics or web fonts.
 
 ## Run locally
